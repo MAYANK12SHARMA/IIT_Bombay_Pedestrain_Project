@@ -1,0 +1,95 @@
+
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment Variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Pytest & Coverage
+# ========================================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ========================================
+# Model Files (Optional)
+# ========================================
+*.pt
+*.pth
+*.onnx
+
+# ========================================
+# Temporary Files
+# ========================================
+temp/
+tmp/
+*.tmp
+
+# ========================================
+# Video Processing Output
+# ========================================
+uploads/
+output/
+outputs/
+recordings/
+events/
+snapshots/
+
+# ========================================
+# Node.js / Next.js
+# ========================================
+node_modules/
+
+.next/
+out/
+build/
+
+# npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================================
+# Cache
+# ========================================
+.cache/
+.mypy_cache/
+
+# ========================================
+# Database
+# ========================================
+*.db
+*.sqlite3
+
+# ========================================
+# Misc
+# ========================================
+*.swp
+*.swo

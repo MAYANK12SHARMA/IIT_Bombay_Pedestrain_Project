@@ -1,0 +1,21 @@
+services:
+  crowd_db:
+    image: postgres:15
+
+    container_name: crowd_monitoring_postgres
+
+    restart: always
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: crowd_monitoring_db
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - crowd_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  crowd_postgres_data:
