@@ -76,9 +76,8 @@ async def create_video_job(
                 detail="Invalid ROI JSON",
             )
 
-    # =====================================
+    
     # SAVE VIDEO
-    # =====================================
 
     os.makedirs(
         "uploads/videos",
@@ -100,10 +99,8 @@ async def create_video_job(
             file.file,
             buffer,
         )
-
-    # =====================================
+   
     # CREATE JOB
-    # =====================================
 
     new_job = Job(
         name=name,
@@ -126,7 +123,6 @@ async def create_video_job(
 # =====================================
 # START VIDEO JOB
 # =====================================
-
 
 @router.post("/{job_id}/start")
 async def start_video_job(

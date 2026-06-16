@@ -30,17 +30,6 @@ from app.services.pedestrian_services.runtime_metrics import (
 )
 
 
-from app.services.pedestrian_services.result_analytics.crowd_metric_service import (
-    CrowdMetricService,
-)
-
-# =====================================
-#  Instance of CrowdMetricService
-# =====================================
-
-crowd_metric_service = CrowdMetricService()
-
-
 class JobProcessor:
 
     def __init__(self):
@@ -292,18 +281,6 @@ class JobProcessor:
                         )
                 except Exception as e:
                     print(f"[ALERT ERROR] {e}")
-
-                # =====================================
-                # SAVE CROWD METRICS
-                # =====================================
-
-                crowd_metric_service.save_metric(
-                    db=db,
-                    job_id=job.id,
-                    frame_number=processed_frames,
-                    fps=fps,
-                    crowd_count=person_count,
-                )
 
                 # =====================================
                 # SAVE OUTPUT VIDEO

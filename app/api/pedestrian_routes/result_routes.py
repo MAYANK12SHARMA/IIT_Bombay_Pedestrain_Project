@@ -134,7 +134,7 @@ async def get_job_alerts(
                 "message": alert.message,
                 "person_count": alert.person_count,
                 "threshold": alert.threshold,
-                "frame_path": alert.frame_path,
+                "frame_path": f"{BackendURL}/{alert.frame_path.replace('\\', '/')}",
                 "created_at": alert.created_at,
             }
         )

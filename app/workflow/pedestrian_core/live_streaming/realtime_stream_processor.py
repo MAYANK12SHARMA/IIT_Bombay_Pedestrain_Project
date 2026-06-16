@@ -25,12 +25,6 @@ from app.services.pedestrian_services.streaming_services.stream_service import (
     stream_service,
 )
 
-from app.services.pedestrian_services.result_analytics.crowd_metric_service import (
-    CrowdMetricService,
-)
-
-crowd_metric_service = CrowdMetricService()
-
 
 class RealtimeStreamProcessor:
 
